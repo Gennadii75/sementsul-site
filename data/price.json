@@ -3,13 +3,13 @@
   "priceNative": null,
   "liquidityUsd": "5.8123",
   "change24h": "0",
-  "bnbUsd": 550.75,
+  "bnbUsd": 560.45,
   "holders": null,
-  "totalSupply": "999997533.0",
+  "totalSupply": "999997481.0",
   "pairUrl": "https://www.geckoterminal.com/bsc/pools/0x24aa65279ff5e5892fdc421b5075331ced959ce9bb79acf0648d6886b170c529",
-  "updatedAt": "2026-11-30T12:25:33.415338Z",
+  "updatedAt": "2026-12-01T02:48:46.253550Z",
   "contract": "0x1FE40AAd7c3c3ccEB4efc9099EFBC57D2Dcc0dC7",
-  "totalBurned": "3970.0",
-  "burnReserve": "249996030.0",
+  "totalBurned": "4050.0",
+  "burnReserve": "249995950.0",
   "contractYear": 0
 }
